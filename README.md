@@ -9,11 +9,29 @@ I am an AI engineer and data analyst in Berlin with a background in genetics and
 
 ## Open-source developer tools
 
-| Tool | The question it answers | Try it |
-|---|---|---|
-| **[Prepublic](https://github.com/egemenozen1/prepublic)** <br> [v0.2.0](https://github.com/egemenozen1/prepublic/releases/tag/v0.2.0) · [npm](https://www.npmjs.com/package/prepublic) | What would I expose by making this repository public? | `npx prepublic --demo` |
-| **[AI Session Doctor](https://github.com/egemenozen1/ai-session-doctor)** <br> [v0.1.0](https://github.com/egemenozen1/ai-session-doctor/releases/tag/v0.1.0) · [npm](https://www.npmjs.com/package/ai-session-doctor) | Why do my Claude Code and Codex sessions burn context? | `npx ai-session-doctor --demo --open` |
-| **[AI Config Inspector](https://github.com/egemenozen1/ai-config-inspector)** <br> [v0.1.0](https://github.com/egemenozen1/ai-config-inspector/releases/tag/v0.1.0) · [npm](https://www.npmjs.com/package/ai-config-inspector) | What does my coding-agent configuration actually do? | `npx ai-config-inspector demo` |
+### [Prepublic](https://github.com/egemenozen1/prepublic)
+
+What would I expose by making this repository public? · [v0.2.0](https://github.com/egemenozen1/prepublic/releases/tag/v0.2.0) · [npm](https://www.npmjs.com/package/prepublic)
+
+```sh
+npx prepublic --demo
+```
+
+### [AI Session Doctor](https://github.com/egemenozen1/ai-session-doctor)
+
+Why do my Claude Code and Codex sessions burn context? · [v0.1.0](https://github.com/egemenozen1/ai-session-doctor/releases/tag/v0.1.0) · [npm](https://www.npmjs.com/package/ai-session-doctor)
+
+```sh
+npx ai-session-doctor --demo --open
+```
+
+### [AI Config Inspector](https://github.com/egemenozen1/ai-config-inspector)
+
+What does my coding-agent configuration actually do? · [v0.1.0](https://github.com/egemenozen1/ai-config-inspector/releases/tag/v0.1.0) · [npm](https://www.npmjs.com/package/ai-config-inspector)
+
+```sh
+npx ai-config-inspector demo
+```
 
 MIT-licensed Node.js command-line tools that run on your machine, send no telemetry and have no runtime dependencies.
 
@@ -32,11 +50,9 @@ The source is private; each case study states its evidence and limits.
 
 ## Background
 
-| | |
-|---|---|
-| **MSc Data Analytics** | BSBI Berlin · 2023–2024 |
-| **BSc Genetics & Bioengineering** | Istanbul Bilgi University · 2017–2023 |
-| **In public code** | JavaScript and Node.js · Python and PyTorch Forecasting · Astro and TypeScript · GitHub Actions |
-| **Languages** | Turkish (native) · English C1 · German C1 |
+- **MSc Data Analytics** — BSBI Berlin, 2023–2024
+- **BSc Genetics & Bioengineering** — Istanbul Bilgi University, 2017–2023
+- **In public code** — JavaScript and Node.js, Python and PyTorch Forecasting, Astro and TypeScript, GitHub Actions
+- **Languages** — Turkish (native), English C1, German C1
 
 <sub>The tools and product work above were built with AI-assisted development.</sub>
