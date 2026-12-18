@@ -47,7 +47,7 @@ The source is private; each case study states its evidence and limits.
 - **[EGO AI Studio](https://egemenozen1.github.io/projects/ego-ai-studio/)** — a human-governed agent system I designed and run for my own work: one director, nine specialists, quality gates and owner approval for anything irreversible.
 - **[Ictavo](https://egemenozen1.github.io/projects/ictavo/)** — a market data product that explains what happened, without advice or forecasts. [Public demo](https://ictavo.mitoric.com/)
 - **[FutureMe AI](https://egemenozen1.github.io/projects/futureme-ai/)** — a decision lab that turns a hard choice into dated predictions and keeps score. [Public demo](https://futureme-ai-6rgq.onrender.com/)
-- **[Genomics Study Intelligence](https://egemenozen1.github.io/projects/genomics-study-intelligence/)** — an RNA-seq study checker that blocks a confounded comparison before any statistics; results cross-checked against R DESeq2. [Public demo](https://gsi-demo-55n.pages.dev/)
+- **[Genomics Study Intelligence](https://egemenozen1.github.io/projects/genomics-study-intelligence/)** — research software for bulk RNA-seq that checks whether a study's design can answer its question before running established statistics (PyDESeq2). Research use only. [Public demo](https://gsi-demo-55n.pages.dev/) with precomputed results
 
 ## Background
 
