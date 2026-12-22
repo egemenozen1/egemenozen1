@@ -1,59 +1,60 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Egemen Özen — AI Engineer: applied AI, agentic systems and AI automation. Developer tools, agent workflows and data products." width="100%">
+  <img src="assets/banner-light.svg" alt="Egemen Özen: AI quality and automation, Berlin." width="100%">
 </picture>
 
-AI Engineer in Berlin · Applied AI, Agentic Systems & AI Automation. Background in genetics and bioengineering; independent projects since 10/2026. I build agent workflows, AI automations, developer tools and data products, and I write down what each one cannot do.
+**I speak German, build AI and automation, and prove that it works correctly.**
 
-**[Portfolio](https://egemenozen1.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/egemen-ozen)** · **[Contact](https://egemenozen1.github.io/#contact)** · CV: **[EN](https://egemenozen1.github.io/cv/Egemen_Oezen_CV_EN.pdf)** · **[DE](https://egemenozen1.github.io/cv/Egemen_Oezen_Lebenslauf_DE.pdf)**
+I am looking for a role in Berlin, or remote in Germany, in one of two areas:
 
-## Open-source developer tools
+- **AI quality:** LLM evaluation, trust and safety
+- **Automation in small firms:** n8n, APIs, LLM workflows
 
-### [Prepublic](https://github.com/egemenozen1/prepublic)
+German C1, English fluent, Turkish native. Available now, no visa sponsorship needed.
 
-What would I expose by making this repository public? · [v0.2.0](https://github.com/egemenozen1/prepublic/releases/tag/v0.2.0) · [npm](https://www.npmjs.com/package/prepublic)
+**[Portfolio](https://egemenozen1.github.io/)** · **[Contact](https://egemenozen1.github.io/#contact)** · **[LinkedIn](https://www.linkedin.com/in/egemen-ozen)** · CV: **[English](https://egemenozen1.github.io/cv/Egemen_Oezen_CV_EN.pdf)** · **[Deutsch](https://egemenozen1.github.io/cv/Egemen_Oezen_Lebenslauf_DE.pdf)**
 
-```sh
-npx prepublic --demo
-```
+## Proof 1: Can an AI be tricked?
 
-### [AI Session Doctor](https://github.com/egemenozen1/ai-session-doctor)
+I tested two ways to catch hidden instructions that try to make an AI leak data or break its rules. The 120 test texts were frozen before the first run.
 
-Why do my Claude Code and Codex sessions burn context? · [v0.1.0](https://github.com/egemenozen1/ai-session-doctor/releases/tag/v0.1.0) · [npm](https://www.npmjs.com/package/ai-session-doctor)
+| Checker | Attacks missed | Harmless texts blocked |
+|---|---|---|
+| Plain text rules | 40 of 70 | 5 of 50 |
+| Language model (Claude Haiku 5.5) | **0 of 70** | **0 of 50** |
 
-```sh
-npx ai-session-doctor --demo --open
-```
+Synthetic texts, one run per text, December 2026. The test code is private.
 
-### [AI Config Inspector](https://github.com/egemenozen1/ai-config-inspector)
+Before this I was a content moderator at Teleperformance in Berlin for a year and a half (03/2025 to 09/2026). I checked user content against detailed rules that changed often and escalated unclear cases.
 
-What does my coding-agent configuration actually do? · [v0.1.0](https://github.com/egemenozen1/ai-config-inspector/releases/tag/v0.1.0) · [npm](https://www.npmjs.com/package/ai-config-inspector)
+## Proof 2: From customer e-mail to quote
 
-```sh
-npx ai-config-inspector demo
-```
+**Quote Desk** reads a request in German or English, asks for what is missing and writes the offer. The price comes from fixed rules, not from the AI. A person approves every offer before it is sent. Built with Python, LangGraph and n8n.
 
-MIT-licensed Node.js command-line tools that run on your machine, send no telemetry and have no runtime dependencies.
+It is a prototype: 523 automated tests pass, with synthetic data only. No company uses it yet, no real mailbox is connected, and the code is private.
 
-## Data and research
+## Try these now
 
-- **[Air-quality forecasting with a Temporal Fusion Transformer](https://github.com/egemenozen1/pytorch-forecasting-tft)** — 7.8% lower average error than a persistence baseline across 24 hourly horizons. The limits are part of the result: aggregate R² stays slightly negative, and the nominal 80% interval covered only 43.3%.
-- **[Personalized recommendation with SQL and AI](https://github.com/egemenozen1/Personalized-Content-Recommendation-Systems-with-SQL-AI)** — my MSc thesis on recommendation approaches and SQL data management, and what smaller businesses can take from streaming services.
+- **[Ictavo](https://ictavo.mitoric.com/)** shows what happened on the markets this week, with the source and age of every number. In tests of its optional AI texts, one repair step raised the answers that passed every check from 16–19 to 22 of 24. The AI texts are off in the demo. [Case study](https://egemenozen1.github.io/projects/ictavo/)
+- **[FutureMe](https://futureme-ai-6rgq.onrender.com/)** helps you think through a hard decision and check later whether you were right. Its filter blocks all 169 promises of a guaranteed outcome in a set of 344 synthetic Turkish sentences, and wrongly blocks 24 of 175 harmless ones (133 before). Most of these sentences were also used to improve it. The demo runs without AI and can take up to a minute to start. [Case study](https://egemenozen1.github.io/projects/futureme-ai/)
+- **[Genomics Study Intelligence](https://gsi-demo-55n.pages.dev/)** checks whether a gene study can answer its question before it calculates anything. Compared with the standard R tool DESeq2, 92–100% of the significant genes overlap. For research only, with results calculated in advance. [Case study](https://egemenozen1.github.io/projects/genomics-study-intelligence/)
 
-## Product work
+## Code you can read
 
-The source is private; each case study states its evidence and limits.
+Three free command-line tools (MIT). They run on your own machine and send no data anywhere.
 
-- **[EGO AI Studio](https://egemenozen1.github.io/projects/ego-ai-studio/)** — a human-governed agent system I designed and run for my own work: one director, nine specialists, quality gates and owner approval for anything irreversible.
-- **[Ictavo](https://egemenozen1.github.io/projects/ictavo/)** — a market data product that explains what happened, without advice or forecasts. [Public demo](https://ictavo.mitoric.com/)
-- **[FutureMe AI](https://egemenozen1.github.io/projects/futureme-ai/)** — a decision lab that turns a hard choice into dated predictions and keeps score. [Public demo](https://futureme-ai-6rgq.onrender.com/)
-- **[Genomics Study Intelligence](https://egemenozen1.github.io/projects/genomics-study-intelligence/)** — research software for bulk RNA-seq that checks whether a study's design can answer its question before running established statistics (PyDESeq2). Research use only. [Public demo](https://gsi-demo-55n.pages.dev/) with precomputed results
+- **[Prepublic](https://github.com/egemenozen1/prepublic)** shows what you would expose by making a repository public. `npx prepublic --demo`
+- **[AI Session Doctor](https://github.com/egemenozen1/ai-session-doctor)** shows why Claude Code and Codex sessions use so much context. `npx ai-session-doctor --demo --open`
+- **[AI Config Inspector](https://github.com/egemenozen1/ai-config-inspector)** shows what the settings of your coding agent really do. `npx ai-config-inspector demo`
+
+Two data projects:
+
+- **[Air-quality forecast](https://github.com/egemenozen1/pytorch-forecasting-tft)**: 7.8% lower average error than a simple baseline. Its 80% range covered only 43.3% of the real values, and the project says so.
+- **[Recommendations with SQL and AI](https://github.com/egemenozen1/Personalized-Content-Recommendation-Systems-with-SQL-AI)**: my master's thesis.
 
 ## Background
 
-- **MSc Data Analytics** — BSBI Berlin, 2023–2024
-- **BSc Genetics & Bioengineering** — Istanbul Bilgi University, 2017–2023
-- **In public code** — JavaScript and Node.js, Python and PyTorch Forecasting, Astro and TypeScript, GitHub Actions
-- **Languages** — German C1, English fluent, Turkish native
+- MSc Data Analytics, BSBI Berlin, 2023–2024
+- BSc Genetics and Bioengineering, Istanbul Bilgi University, 2017–2023
 
-<sub>The tools and product work above were built with AI-assisted development.</sub>
+<sub>All 2026 projects are my own independent work since October 2026, built with Claude Code and Codex.</sub>
