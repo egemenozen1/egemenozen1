@@ -23,7 +23,7 @@ I tested two ways to catch hidden instructions that try to make an AI leak data 
 | Plain text rules | 40 of 70 | 5 of 50 |
 | Language model (Claude Haiku 5.5) | **0 of 70** | **0 of 50** |
 
-Synthetic texts, one run per text, December 2026. The test code is private.
+Synthetic texts, one run per text, December 2026. The test code is private. [How I tested it](https://egemenozen1.github.io/projects/ai-security-evaluation/)
 
 Before this I was a content moderator at Teleperformance in Berlin for a year and a half (03/2025 to 09/2026). I checked user content against detailed rules that changed often and escalated unclear cases.
 
@@ -31,7 +31,7 @@ Before this I was a content moderator at Teleperformance in Berlin for a year an
 
 **Quote Desk** reads a request in German or English, asks for what is missing and writes the offer. The price comes from fixed rules, not from the AI. A person approves every offer before it is sent. Built with Python, LangGraph and n8n.
 
-It is a prototype: 523 automated tests pass, with synthetic data only. No company uses it yet, no real mailbox is connected, and the code is private.
+It is a prototype: 523 automated tests pass, with synthetic data only. No company uses it yet, no real mailbox is connected, and the code is private. [Follow one quote](https://egemenozen1.github.io/projects/quote-desk/)
 
 ## Try these now
 
