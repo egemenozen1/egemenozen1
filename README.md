@@ -14,6 +14,21 @@ German C1, English fluent, Turkish native. Available now, no visa sponsorship ne
 
 **[Portfolio](https://egemenozen1.github.io/)** · **[Für kleine Betriebe (Deutsch)](https://egemenozen1.github.io/de/)** · **[Contact](https://egemenozen1.github.io/#contact)** · **[LinkedIn](https://www.linkedin.com/in/egemen-ozen)** · CV: **[English](https://egemenozen1.github.io/cv/Egemen_Oezen_CV_EN.pdf)** · **[Deutsch](https://egemenozen1.github.io/cv/Egemen_Oezen_Lebenslauf_DE.pdf)**
 
+## Demos & walkthroughs
+
+Explore all six projects without signing in. The source code stays private.
+
+| Project | What to explore | Link |
+|:---|:---|:---|
+| **Ictavo** | See which holdings moved a sample portfolio this week. | [Live demo ↗](https://ictavo.mitoric.com/) |
+| **FutureMe** | Compare a past prediction with the actual outcome. | [Live demo ↗](https://futureme-ai-6rgq.onrender.com/) |
+| **Genomics Study Intelligence** | Check whether a study can answer its research question. | [Demo studies ↗](https://gsi-demo-55n.pages.dev/) |
+| **Gatehouse** | Follow a customer email from pricing to an approved PDF quote. | [Visual tour ↗](https://egemenozen1.github.io/projects/quote-desk/) |
+| **EGO AI Studio** | See how I assign work to nine agents and review their output. | [Studio tour ↗](https://egemenozen1.github.io/projects/ego-ai-studio/) |
+| **AI Security Evaluation Lab** | Compare two ways to spot hidden instructions in 120 texts. | [Test results ↗](https://egemenozen1.github.io/projects/ai-security-evaluation/) |
+
+<sub>FutureMe may take up to a minute to start. The genomics demo uses precomputed results.</sub>
+
 ## Proof 1: Can an AI be tricked?
 
 I tested two ways to catch hidden instructions that try to make an AI leak data or break its rules. The 120 test texts were frozen before the first run.
@@ -35,11 +50,11 @@ I gave it 30 messy, invented e-mails that the model (Claude Haiku 5.5) had not s
 
 It is a prototype, tested with invented data only: 704 automated tests pass. No company uses it yet, no real mailbox is connected, and the code is private. [Follow one quote in five pictures](https://egemenozen1.github.io/projects/quote-desk/)
 
-## Try these now
+## What I tested
 
-- **[Ictavo](https://ictavo.mitoric.com/)** shows what happened on the markets this week, with the source and age of every number. In tests of its optional AI texts, one repair step raised the answers that passed every check from 16–19 to 22 of 24. The AI texts are off in the demo. [Case study](https://egemenozen1.github.io/projects/ictavo/)
-- **[FutureMe](https://futureme-ai-6rgq.onrender.com/)** helps you think through a hard decision and check later whether you were right. Its filter blocks all 169 promises of a guaranteed outcome in a set of 344 synthetic Turkish sentences, and wrongly blocks 24 of 175 harmless ones (133 before). Most of these sentences were also used to improve it. The demo runs without AI and can take up to a minute to start. [Case study](https://egemenozen1.github.io/projects/futureme-ai/)
-- **[Genomics Study Intelligence](https://gsi-demo-55n.pages.dev/)** checks whether a gene study can answer its question before it calculates anything. Compared with the standard R tool DESeq2, 92–100% of the significant genes overlap. For research only, with results calculated in advance. [Case study](https://egemenozen1.github.io/projects/genomics-study-intelligence/)
+- **[Ictavo](https://egemenozen1.github.io/projects/ictavo/)** shows what happened on the markets this week, with the source and age of every number. In tests of its optional AI texts, one repair step raised the answers that passed every check from 16–19 to 22 of 24. The AI texts are off in the demo.
+- **[FutureMe](https://egemenozen1.github.io/projects/futureme-ai/)** helps you think through a hard decision and check later whether you were right. Its filter blocks all 169 promises of a guaranteed outcome in a set of 344 synthetic Turkish sentences, and wrongly blocks 24 of 175 harmless ones (133 before). Most of these sentences were also used to improve it. The demo runs without AI.
+- **[Genomics Study Intelligence](https://egemenozen1.github.io/projects/genomics-study-intelligence/)** checks whether a gene study can answer its question before it calculates anything. Compared with the standard R tool DESeq2, 92–100% of the significant genes overlap. For research only, with results calculated in advance.
 
 ## How I work every day
 
