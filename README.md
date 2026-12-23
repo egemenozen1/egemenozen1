@@ -43,7 +43,7 @@ It is a prototype: 523 automated tests pass, with synthetic data only. No compan
 
 Three free command-line tools (MIT). They run on your own machine and send no data anywhere.
 
-- **[Prepublic](https://github.com/egemenozen1/prepublic)** shows what you would expose by making a repository public. `npx prepublic --demo`
+- **[Prepublic](https://github.com/egemenozen1/prepublic)** checks a repository before you make it public and prints, step by step, what to fix. `npx prepublic --demo`
 - **[AI Session Doctor](https://github.com/egemenozen1/ai-session-doctor)** shows why Claude Code and Codex sessions use so much context. `npx ai-session-doctor --demo --open`
 - **[AI Config Inspector](https://github.com/egemenozen1/ai-config-inspector)** shows what the settings of your coding agent really do. `npx ai-config-inspector demo`
 
